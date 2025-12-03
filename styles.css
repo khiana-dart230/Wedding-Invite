@@ -1,0 +1,100 @@
+@font-face {
+    font-family: "Tangerine-Regular";
+    src: url("Tangerine-Regular.ttf");
+}
+@font-face {
+    font-family: "Limelight";
+    src: url("Limelight.ttf");
+}
+
+.container {
+    background-color: pink;
+    width: 600px;
+height: 200px;
+overflow: auto;
+    border: 2px solid gold;
+    padding: 30px 50px;
+    margin:  auto;
+    position: relative;
+    top: 200px;
+}
+
+.container2 {
+    background-color: pink;
+    width: 50px;
+height: 60px;
+    border: 2px solid gold;
+    padding: 29px 50px;
+    margin: auto;
+    position: relative;
+    top: -200px;
+
+}
+
+.container3 {
+    background-color: pink;
+    width: 370px;
+height: 140px;
+    border: 2px solid gold;
+    padding: 30px 63px;
+    margin: 100px auto;
+overflow: hidden;
+}
+
+.div2 {
+font-size: x-large;
+font-family: "Limelight";
+font-style: normal;
+   color: white;
+    margin: auto;
+    position: relative;
+        top: 2px;
+    left: -20px;
+}
+
+p {
+font-size: xx-large;
+font-family: "Tangerine-Regular";
+font-style: normal;
+    color: white;
+}
+
+.p2 {
+    text-align: center;
+    font-size: x-large;
+font-family: "Tangerine-Regular";
+font-weight: 200;
+font-style: normal;
+        
+}
+
+.p3  {
+    text-align-last: center;
+    font-size: large;
+font-family: "Limelight";
+font-style: normal;
+
+}
+
+li {
+    font-size: large;
+font-family: "Limelight";
+font-style: normal;;
+    color: white;
+        
+}
+
+table {
+    border: solid 2px gold;
+    background-color: rgb(255, 192, 203);
+    position: relative;
+    top: -80px;
+    margin: 20px auto;
+    font-style: oblique;
+}
+
+body {
+background-image: url(imgs/BRP12-386-3.webp);
+}
+
+
